@@ -1,17 +1,23 @@
 {
-  "version": "2.4.1",
-  "notes": "v2.4.1 首个支持自动增量更新的版本",
+  "version": "2.4.2",
+  "notes": "新增 oplusreserve2（256MB）空白镜像制作；分区补丁按大小自动识别",
   "mandatory": false,
   "file": {
-    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.4.1.exe",
-    "sha256": "af88eac249d87493f7131e9a0ccf2d320465d6776f386714ef6dca20ee497c10",
-    "size": 28589319
+    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.4.2.exe",
+    "sha256": "63f3bf35676c03bbed44dd02e07c000d880e61438922288e6bdb3479847a9cfc",
+    "size": 28591883
   },
   "patches": {
+    "2.4.1": {
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.1_to_2.4.2.bsdiff",
+      "sha256": "a7b75444b67572f73e291ce442c493860ff45c84e33b11de00af70b535da13c8",
+      "size": 462536,
+      "base_sha256": "af88eac249d87493f7131e9a0ccf2d320465d6776f386714ef6dca20ee497c10"
+    },
     "2.4.0": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.0_to_2.4.1.bsdiff",
-      "sha256": "70e11d141640a5e3558ffce205862d24ee95eeb44c51385ecad8ab4b7b06d8dc",
-      "size": 469142,
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.0_to_2.4.2.bsdiff",
+      "sha256": "84c4e6da3fedfaef12466ab3c8a1f435e95020a4bd67e29a8533918ec74f60f0",
+      "size": 472007,
       "base_sha256": "50a9b2a1849bcd65bb97069a6b3bc7c585e6a2238d779c1bacbc065b2f7c56c5"
     }
   }
