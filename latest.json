@@ -1,23 +1,29 @@
 {
-  "version": "2.4.2",
-  "notes": "新增 oplusreserve2（256MB）空白镜像制作；分区补丁按大小自动识别",
+  "version": "2.4.3",
+  "notes": "protect1 template aligned to ARTEMIS (with DEV_INFO)",
   "mandatory": false,
   "file": {
-    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.4.2.exe",
-    "sha256": "63f3bf35676c03bbed44dd02e07c000d880e61438922288e6bdb3479847a9cfc",
-    "size": 28591883
+    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.4.3.exe",
+    "sha256": "d0eb482ad1e94289da0711e190a4995cc32d64791398d8109d80eff94e715a28",
+    "size": 28591128
   },
   "patches": {
+    "2.4.2": {
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.2_to_2.4.3.bsdiff",
+      "sha256": "e1ce7a07b151d4493512916d07053743aebe382db53ca3c41f81a90d1bac8ec7",
+      "size": 448891,
+      "base_sha256": "63f3bf35676c03bbed44dd02e07c000d880e61438922288e6bdb3479847a9cfc"
+    },
     "2.4.1": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.1_to_2.4.2.bsdiff",
-      "sha256": "a7b75444b67572f73e291ce442c493860ff45c84e33b11de00af70b535da13c8",
-      "size": 462536,
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.1_to_2.4.3.bsdiff",
+      "sha256": "5b1ea95ab1dd30de042e5494f564c2185a59038c69a0679d6d57dc5077aeb897",
+      "size": 491551,
       "base_sha256": "af88eac249d87493f7131e9a0ccf2d320465d6776f386714ef6dca20ee497c10"
     },
     "2.4.0": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.0_to_2.4.2.bsdiff",
-      "sha256": "84c4e6da3fedfaef12466ab3c8a1f435e95020a4bd67e29a8533918ec74f60f0",
-      "size": 472007,
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.0_to_2.4.3.bsdiff",
+      "sha256": "39765707f6f07c776c82409f2c182e74e1502d69065135b6b77e2de376395d29",
+      "size": 500744,
       "base_sha256": "50a9b2a1849bcd65bb97069a6b3bc7c585e6a2238d779c1bacbc065b2f7c56c5"
     }
   }
