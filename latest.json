@@ -1,0 +1,18 @@
+{
+  "version": "2.4.1",
+  "notes": "v2.4.1 首个支持自动增量更新的版本",
+  "mandatory": false,
+  "file": {
+    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.4.1.exe",
+    "sha256": "af88eac249d87493f7131e9a0ccf2d320465d6776f386714ef6dca20ee497c10",
+    "size": 28589319
+  },
+  "patches": {
+    "2.4.0": {
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.0_to_2.4.1.bsdiff",
+      "sha256": "70e11d141640a5e3558ffce205862d24ee95eeb44c51385ecad8ab4b7b06d8dc",
+      "size": 469142,
+      "base_sha256": "50a9b2a1849bcd65bb97069a6b3bc7c585e6a2238d779c1bacbc065b2f7c56c5"
+    }
+  }
+}
