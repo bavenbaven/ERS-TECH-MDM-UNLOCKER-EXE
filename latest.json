@@ -1,24 +1,24 @@
 {
-  "version": "2.4.4",
-  "notes": "fix bootloop: stop suspending carrierconfig/devicelock/subsys; APK 1.3.9",
+  "version": "2.4.5",
+  "notes": "new ERS TECH icon + header logo; APK 1.3.10 with launcher icon",
   "mandatory": false,
   "file": {
-    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.4.4.exe",
-    "sha256": "a4c4abf7f5742fe34c4b2ad45f65a6427dab7246e4f0503708499879aa9146d1",
-    "size": 28592311
+    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.4.5.exe",
+    "sha256": "11be9d8e2038e1feb8ae52f26bee2ced7ca6df2871c9bd5fc3321204b64c9276",
+    "size": 28855661
   },
   "patches": {
-    "2.4.3": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.3_to_2.4.4.bsdiff",
-      "sha256": "1816d330140893e059a7181c41c207c602928b0b198690d7dfb3a513b8c8409e",
-      "size": 497075,
-      "base_sha256": "d0eb482ad1e94289da0711e190a4995cc32d64791398d8109d80eff94e715a28"
+    "2.4.4": {
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.4_to_2.4.5.bsdiff",
+      "sha256": "b32e41b407cb5ddadf9b412ac836604806a3fa2e6deae1e7824374e77c90cc72",
+      "size": 770050,
+      "base_sha256": "a4c4abf7f5742fe34c4b2ad45f65a6427dab7246e4f0503708499879aa9146d1"
     },
-    "2.4.2": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.2_to_2.4.4.bsdiff",
-      "sha256": "2331775ea068f4bce97e5f4d47a0618ec735509cfa513d61b766e7a96f828b92",
-      "size": 528654,
-      "base_sha256": "63f3bf35676c03bbed44dd02e07c000d880e61438922288e6bdb3479847a9cfc"
+    "2.4.3": {
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.3_to_2.4.5.bsdiff",
+      "sha256": "c84e75352f4249659570b121d60e6b801697bb20d11e38cd6ae2eec5f9241b49",
+      "size": 770800,
+      "base_sha256": "d0eb482ad1e94289da0711e190a4995cc32d64791398d8109d80eff94e715a28"
     }
   }
 }
