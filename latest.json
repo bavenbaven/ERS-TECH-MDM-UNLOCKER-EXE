@@ -1,29 +1,29 @@
 {
-  "version": "2.5.1",
-  "notes": "login window: add self-service buy-card link (opens ers-tech.net/faka)",
+  "version": "2.5.2",
+  "notes": "buy-card link also on the online-activation tab",
   "mandatory": false,
   "file": {
-    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.5.1.exe",
-    "sha256": "d576bfbe68460e4bc5289884cc38078623286466ad74a60752d9063f703e9bc9",
-    "size": 29052279
+    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.5.2.exe",
+    "sha256": "c1b5efe3f57c663aa7106ea2fbed10386664939728375c3107f5196875f14f47",
+    "size": 29050860
   },
   "patches": {
+    "2.5.1": {
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.5.1_to_2.5.2.bsdiff",
+      "sha256": "5b65f8fbffb195403682d653c1c981b68741cd3d1ade610a9c29a6c03e642fd7",
+      "size": 428664,
+      "base_sha256": "d576bfbe68460e4bc5289884cc38078623286466ad74a60752d9063f703e9bc9"
+    },
     "2.5.0": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.5.0_to_2.5.1.bsdiff",
-      "sha256": "44057ec7618992e0dd1c904bd2a0eedbfbed8ab57c1fadaa9634443409a244d7",
-      "size": 453313,
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.5.0_to_2.5.2.bsdiff",
+      "sha256": "ee0c9f00e4665d5bc83b0fa3497c6dceadb2e33ed2765267cc9c4237d197776e",
+      "size": 451495,
       "base_sha256": "d27b59940e5af722174f0e3620c60fe0eb86f7269b78dd230e791f82689aa1ea"
     },
-    "2.4.9": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.9_to_2.5.1.bsdiff",
-      "sha256": "39559872fdc09938791e8c2a80f78f4e52ee8abab5dd357ef8c58959ba3c5036",
-      "size": 472832,
-      "base_sha256": "24713ab7f26924cfaf786663a003aea9893ae292b2f3f96c9c74401cc180d6bf"
-    },
     "2.4.5": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.5_to_2.5.1.bsdiff",
-      "sha256": "dbe65e09e31be18db719e2a2e86fbd474177663960d06f288139ee92d7320264",
-      "size": 665659,
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.5_to_2.5.2.bsdiff",
+      "sha256": "0a31475b4ce5b9eda0cc59917c1276319422489e48761189b80f7311dd55c5c9",
+      "size": 668613,
       "base_sha256": "11be9d8e2038e1feb8ae52f26bee2ced7ca6df2871c9bd5fc3321204b64c9276"
     }
   },
