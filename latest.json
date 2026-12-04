@@ -1,42 +1,30 @@
 {
-  "version": "2.4.9",
-  "notes": "update check now picks the newest manifest across sources (raw cache no longer hides new versions)",
+  "version": "2.5.0",
+  "notes": "code split into ui mixins + unit tests (18) + repo slimming",
   "mandatory": false,
   "file": {
-    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.4.9.exe",
-    "sha256": "24713ab7f26924cfaf786663a003aea9893ae292b2f3f96c9c74401cc180d6bf",
-    "size": 29043000
+    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.5.0.exe",
+    "sha256": "d27b59940e5af722174f0e3620c60fe0eb86f7269b78dd230e791f82689aa1ea",
+    "size": 29051559
   },
   "patches": {
+    "2.4.9": {
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.9_to_2.5.0.bsdiff",
+      "sha256": "09ea209ee1a1bb1b0c1f7c4958d9193e2277e70e1255694ad589c5663273b752",
+      "size": 472434,
+      "base_sha256": "24713ab7f26924cfaf786663a003aea9893ae292b2f3f96c9c74401cc180d6bf"
+    },
     "2.4.8": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.8_to_2.4.9.bsdiff",
-      "sha256": "3ebf2e620ec1c33bf0f996e20aede698d5bfd136293cdcf6d9eb7daeb4483473",
-      "size": 471024,
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.8_to_2.5.0.bsdiff",
+      "sha256": "74b33f9bcbc0b98c4cfb08f030965c8dcef7474042a535aa78ad7bbcdc6224eb",
+      "size": 483755,
       "base_sha256": "292bd1d4a09188e3edd8636d34e0f259d0f3591a7595aa512802efcc6e971b6c"
     },
-    "2.4.7": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.7_to_2.4.9.bsdiff",
-      "sha256": "e07dc2d6ceb361abfb4b26573415f03aab8301ebaeb4e744511ffb2662e15ce8",
-      "size": 555099,
-      "base_sha256": "bbedcb69ea9c5878405523278bc6f896ca5d9cb82ae00524e23106b975df31cf"
-    },
-    "2.4.6": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.6_to_2.4.9.bsdiff",
-      "sha256": "65f3ebf996c5466819e74fb44865cb39d023a4da2f7770fe44d41132c0f13eb4",
-      "size": 562970,
-      "base_sha256": "63b4bb2f19fef1175a221fd99f2524dcdc50953789faf1ba7d3bf252607a3779"
-    },
     "2.4.5": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.5_to_2.4.9.bsdiff",
-      "sha256": "11ba607561d2fd2e0d1a2ff6be390d3cbd7b63d0402c67be30485d5b9bb830ca",
-      "size": 660480,
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.5_to_2.5.0.bsdiff",
+      "sha256": "9507d5e66593f47ad64b962cdd97cfe528bfb64a70383f0614b1f3fcaef78f6c",
+      "size": 669327,
       "base_sha256": "11be9d8e2038e1feb8ae52f26bee2ced7ca6df2871c9bd5fc3321204b64c9276"
-    },
-    "2.4.4": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.4_to_2.4.9.bsdiff",
-      "sha256": "4bfeb91a46d4169734ff086cb13b88eef345a144e386a323cf2ca7a6e5ff0888",
-      "size": 969654,
-      "base_sha256": "a4c4abf7f5742fe34c4b2ad45f65a6427dab7246e4f0503708499879aa9146d1"
     }
   },
   "mirrors": [
