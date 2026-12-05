@@ -1,29 +1,29 @@
 {
-  "version": "2.5.7",
-  "notes": "partition patch now warns loudly: the generated image is BLANK and will brick a real device; back up the original partition first",
+  "version": "2.5.8",
+  "notes": "partition patch: auto-backup the original partition before generating the blank image, and show the restore path",
   "mandatory": false,
   "file": {
-    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.5.7.exe",
-    "sha256": "4891ffd04c0098d82a5a6b80b1811f2ac0e3651e910cdfd8ac9ce9a8ac279264",
-    "size": 29055836
+    "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/ERS_MDM_UNLOCKER_2.5.8.exe",
+    "sha256": "08c794f0ff1fb7db706ee0191fc9ac29f7c2bf45b3346bd11030a7cc7292e215",
+    "size": 29057996
   },
   "patches": {
+    "2.5.7": {
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.5.7_to_2.5.8.bsdiff",
+      "sha256": "cc363198bd2e6c4f253656076b5605978d158217a68f324488df13eba3bc9e92",
+      "size": 423573,
+      "base_sha256": "4891ffd04c0098d82a5a6b80b1811f2ac0e3651e910cdfd8ac9ce9a8ac279264"
+    },
     "2.5.6": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.5.6_to_2.5.7.bsdiff",
-      "sha256": "4684b7cad5e6ef400e20b3ceaaa3d02da9c9df98f2438b8977c96c08941ef257",
-      "size": 421668,
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.5.6_to_2.5.8.bsdiff",
+      "sha256": "3280682610ed22803c1d1b6182987626051ff161c54cde45c4c6a81d6dde0741",
+      "size": 423990,
       "base_sha256": "8e5a4c616e4f9ae6b52fddcf28976725a022b8ef7d72eb4465ed2cc696529718"
     },
-    "2.5.5": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.5.5_to_2.5.7.bsdiff",
-      "sha256": "f440473c4021f2fa9914bd43c150d9a9a14c4a21b88e578c5fcbb2790c54fec0",
-      "size": 432068,
-      "base_sha256": "f916dffd0c180d32db392549c0e4380f3818b810e38653145079a8546ab18792"
-    },
     "2.4.5": {
-      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.5_to_2.5.7.bsdiff",
-      "sha256": "1cddf6cf8d01b306ad58f824776bf0d4b98c99fcd1154da72c0f27601bfa75d5",
-      "size": 738042,
+      "url": "https://raw.githubusercontent.com/bavenbaven/ERS-TECH-MDM-UNLOCKER-EXE/main/2.4.5_to_2.5.8.bsdiff",
+      "sha256": "14d35df714cda3991f539d2ba584542bf75e7cc98ef009dbc16472e81962adaf",
+      "size": 740208,
       "base_sha256": "11be9d8e2038e1feb8ae52f26bee2ced7ca6df2871c9bd5fc3321204b64c9276"
     }
   },
